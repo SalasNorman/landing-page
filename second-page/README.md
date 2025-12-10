@@ -24,7 +24,7 @@ The main goal of this project is to improve my front-end development skills and 
 
 ## 📸 Preview (optional)
 
-![alt text](image.png)
+![Screenshot](image.png)
 
 ---
 
